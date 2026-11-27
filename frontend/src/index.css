@@ -1,0 +1,230 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #ffffff;
+  background: #151121;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  min-width: 0;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 18% 0%, rgba(126, 34, 206, 0.12), transparent 38%), #151121;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  min-height: 40px;
+}
+
+:focus-visible {
+  outline: 2px solid #c084fc;
+  outline-offset: 3px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* TYPOGRAPHY */
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+/* NAVIGATION */
+
+.nav-link {
+  color: rgba(237, 233, 254, 0.75);
+  font-size: 14px;
+  transition: color 0.25s ease;
+}
+
+.nav-link:hover {
+  color: #c4b5fd;
+}
+
+/* BUTTONS */
+
+.purple-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 999px;
+  padding: 14px 26px;
+  background: linear-gradient(135deg, #a855f7, #7c3aed);
+  color: #ffffff !important;
+  font-weight: 700;
+  box-shadow: 0 6px 20px rgba(147, 51, 234, 0.2);
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.purple-button:hover {
+  transform: translateY(-1px);
+  background: linear-gradient(135deg, #c084fc, #9333ea);
+  box-shadow: 0 8px 24px rgba(168, 85, 247, 0.28);
+}
+
+.outline-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 1px solid rgba(216, 180, 254, 0.4);
+  border-radius: 999px;
+  padding: 14px 26px;
+  color: #ffffff !important;
+  background: rgba(30, 15, 55, 0.45);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.outline-button:hover {
+  border-color: #c084fc;
+  background: rgba(147, 51, 234, 0.2);
+}
+
+/* PURPLE GRADIENT TEXT */
+
+.purple-gradient-text {
+  background: linear-gradient(90deg, #e9d5ff, #c084fc, #9333ea);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* HERO IMAGE */
+
+.hero-section {
+  isolation: isolate;
+}
+
+.hero-image {
+  object-position: center 40%;
+  animation: heroZoom 25s ease-in-out infinite alternate;
+}
+
+@keyframes heroZoom {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.08);
+  }
+}
+
+/* MOVING PURPLE LIGHTS */
+
+.purple-glow {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.22) 0%, rgba(126, 34, 206, 0.08) 42%, transparent 72%);
+  filter: blur(55px);
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+/* FESTIVAL CARDS */
+
+.festival-card {
+  transition:
+    transform 0.4s ease,
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.festival-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(192, 132, 252, 0.4);
+  box-shadow: 0 14px 38px rgba(88, 28, 135, 0.16);
+}
+
+/* ARTIST CARDS */
+
+.artist-card img {
+  transition: transform 0.5s ease;
+}
+
+/* CTA */
+
+.cta-section {
+  background: linear-gradient(120deg, #3b1a5d, #54258a 55%, #3c1b65);
+  box-shadow: 0 14px 44px rgba(40, 17, 67, 0.22);
+}
+
+/* FOOTER */
+
+.footer-link {
+  transition: color 0.25s ease;
+}
+
+.footer-link:hover {
+  color: #c084fc;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .purple-glow {
+    width: 350px;
+    height: 350px;
+    filter: blur(45px);
+  }
+
+  .hero-section {
+    min-height: 750px;
+  }
+
+  .hero-image {
+    object-position: center;
+  }
+
+  .cta-section {
+    padding-block: 4rem;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

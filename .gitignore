@@ -1,0 +1,43 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+backend/venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node and build output
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Local archives, logs, databases, and backups
+*.zip
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*.mdf
+*.ldf
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

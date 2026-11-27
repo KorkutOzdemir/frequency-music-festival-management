@@ -1,0 +1,9 @@
+fastapi[standard]
+uvicorn[standard]
+pyodbc
+python-dotenv
+pydantic
+
+pwdlib[argon2]
+PyJWT
+email-validator

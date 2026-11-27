@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="frequency" x1="5" y1="4" x2="43" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c084fc" />
+      <stop offset="1" stop-color="#6d28d9" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="13" fill="url(#frequency)" />
+  <path d="M28 11v19.5M28 11l9-1.5v17" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="22" cy="32" rx="6" ry="4.5" transform="rotate(-20 22 32)" fill="white" />
+  <ellipse cx="31" cy="29.5" rx="6" ry="4.5" transform="rotate(-20 31 29.5)" fill="white" />
+</svg>
